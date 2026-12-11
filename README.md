@@ -4,7 +4,7 @@ An end-to-end analysis of a company's purchasing process, from **purchase order 
 
 > **Data note:** all data is **fictional** (fictional vendors, simulated payments). The project follows the general buy-to-pay workflow of a large payments company, in the style of Paytm. It is an independent portfolio case study. It is **not Paytm data**, and Paytm has not reviewed or endorsed it.
 
-[![Open the notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/https://github.com/Biswajyoti2025/procure-to-pay-analytics/blob/main/notebooks/procure_to_pay_project.ipynb)
+[![Open the notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/procure-to-pay-analytics/blob/main/notebooks/procure_to_pay_project.ipynb)
 
 ## Live dashboards (Tableau Public)
 
