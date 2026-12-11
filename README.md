@@ -91,4 +91,4 @@ Colab deletes its files when the session ends, so re-upload the CSVs and re-run 
 
 ## Author
 
-**Biswajyoti Chakraborty** | [LinkedIn](linkedin.com/in/biswajyoti-chakraborty) | [GitHub](https://github.com/Biswajyoti2025)
+**Biswajyoti Chakraborty** | [LinkedIn](https://www.linkedin.com/in/biswajyoti-chakraborty-170430336/) | [GitHub](https://github.com/Biswajyoti2025)
