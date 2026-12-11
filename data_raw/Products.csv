@@ -1,0 +1,101 @@
+product_id,product_name,category_id,unit_of_measure,estimated_unit_price,currency,product_status,product_description
+PROD-0001,Business Laptop Standard,CAT-001,Unit,65000.00,INR,Active,Standard business laptop for employees
+PROD-0002,Business Laptop Premium,CAT-001,Unit,95000.00,INR,Active,Premium laptop for advanced business workloads
+PROD-0003,Desktop Computer,CAT-001,Unit,52000.00,INR,Active,Desktop computer for office workstations
+PROD-0004,Enterprise Server,CAT-001,Unit,450000.00,INR,Active,Server hardware for enterprise workloads
+PROD-0005,Computer Monitor 24 Inch,CAT-001,Unit,12500.00,INR,Active,External monitor for office workstations
+PROD-0006,Computer Monitor 27 Inch,CAT-001,Unit,22000.00,INR,Active,Large monitor for professional workstations
+PROD-0007,Wireless Keyboard,CAT-001,Unit,1800.00,INR,Active,Wireless keyboard for office computers
+PROD-0008,Wireless Mouse,CAT-001,Unit,900.00,INR,Active,Wireless mouse for office computers
+PROD-0009,Network Router,CAT-001,Unit,8500.00,INR,Active,Network router for office connectivity
+PROD-0010,External Storage Drive,CAT-001,Unit,7500.00,INR,Active,External storage device for business data
+PROD-0011,Office Productivity Suite,CAT-002,License,6500.00,INR,Active,Productivity software license per user
+PROD-0012,Project Management Software,CAT-002,License,12000.00,INR,Active,Project management platform license per user
+PROD-0013,CRM Software Subscription,CAT-002,Month,18000.00,INR,Active,Customer relationship management subscription
+PROD-0014,Accounting Software,CAT-002,Year,24000.00,INR,Active,Annual accounting software subscription
+PROD-0015,Antivirus Software,CAT-002,Year,1800.00,INR,Active,Annual endpoint security license
+PROD-0016,Database Management Software,CAT-002,License,35000.00,INR,Active,Database software license
+PROD-0017,Data Visualisation Software,CAT-002,License,15000.00,INR,Active,Data visualisation software user license
+PROD-0018,HR Management Software,CAT-002,Month,22000.00,INR,Active,Human resources software subscription
+PROD-0019,Document Management Software,CAT-002,Month,9000.00,INR,Active,Document storage and management subscription
+PROD-0020,Collaboration Software,CAT-002,Month,7000.00,INR,Active,Team collaboration software subscription
+PROD-0021,Cloud Compute Instance,CAT-003,Month,28000.00,INR,Active,Cloud computing resources per month
+PROD-0022,Cloud Storage,CAT-003,Month,8500.00,INR,Active,Cloud storage allocation per month
+PROD-0023,Cloud Database Service,CAT-003,Month,16000.00,INR,Active,Managed cloud database service
+PROD-0024,Cloud Backup Service,CAT-003,Month,6500.00,INR,Active,Cloud backup and recovery service
+PROD-0025,Cloud Security Service,CAT-003,Month,14000.00,INR,Active,Cloud security monitoring service
+PROD-0026,Data Centre Rack Space,CAT-003,Month,32000.00,INR,Active,Data centre rack hosting service
+PROD-0027,Disaster Recovery Service,CAT-003,Month,45000.00,INR,Active,Disaster recovery infrastructure service
+PROD-0028,Cloud Network Bandwidth,CAT-003,Month,11000.00,INR,Active,Cloud network bandwidth allocation
+PROD-0029,Container Hosting Service,CAT-003,Month,19000.00,INR,Active,Container hosting and orchestration service
+PROD-0030,Cloud Monitoring Service,CAT-003,Month,5500.00,INR,Active,Cloud infrastructure monitoring service
+PROD-0031,Business Internet Connection,CAT-004,Month,4500.00,INR,Active,Office broadband internet connection
+PROD-0032,Dedicated Internet Leased Line,CAT-004,Month,28000.00,INR,Active,Dedicated enterprise internet connection
+PROD-0033,Corporate Mobile Plan,CAT-004,Month,799.00,INR,Active,Monthly corporate mobile connection
+PROD-0034,Enterprise Telephone Service,CAT-004,Month,2500.00,INR,Active,Office telephone connectivity service
+PROD-0035,Network Firewall Service,CAT-004,Month,12000.00,INR,Active,Network firewall connectivity service
+PROD-0036,Video Conferencing Service,CAT-004,Month,6500.00,INR,Active,Enterprise video conferencing subscription
+PROD-0037,Network Switch,CAT-004,Unit,18000.00,INR,Active,Network switch for office infrastructure
+PROD-0038,WiFi Access Point,CAT-004,Unit,8500.00,INR,Active,Wireless access point for office networks
+PROD-0039,Telecom Installation Service,CAT-004,Service,7500.00,INR,Active,Telecom equipment installation service
+PROD-0040,Network Maintenance Service,CAT-004,Month,9500.00,INR,Active,Monthly network maintenance support
+PROD-0041,Domestic Courier Service,CAT-005,Shipment,180.00,INR,Active,Domestic parcel delivery service
+PROD-0042,Express Courier Service,CAT-005,Shipment,350.00,INR,Active,Express domestic parcel delivery
+PROD-0043,International Courier Service,CAT-005,Shipment,1200.00,INR,Active,International document and parcel delivery
+PROD-0044,Local Transportation Service,CAT-005,Trip,850.00,INR,Active,Local goods transportation service
+PROD-0045,Warehouse Storage,CAT-005,Month,18000.00,INR,Active,Monthly warehouse storage service
+PROD-0046,Packaging Material,CAT-005,Unit,45.00,INR,Active,Protective packaging material per unit
+PROD-0047,Bulk Freight Transportation,CAT-005,Shipment,8500.00,INR,Active,Bulk freight transportation service
+PROD-0048,Last Mile Delivery Service,CAT-005,Shipment,95.00,INR,Active,Last mile delivery service per shipment
+PROD-0049,Reverse Logistics Service,CAT-005,Shipment,220.00,INR,Active,Return shipment and reverse logistics
+PROD-0050,Logistics Tracking Service,CAT-005,Month,5000.00,INR,Active,Monthly logistics tracking service
+PROD-0051,Digital Advertising Campaign,CAT-006,Campaign,75000.00,INR,Active,Digital advertising campaign management
+PROD-0052,Social Media Management,CAT-006,Month,35000.00,INR,Active,Monthly social media management service
+PROD-0053,Search Engine Advertising,CAT-006,Campaign,50000.00,INR,Active,Search engine advertising campaign
+PROD-0054,Creative Design Service,CAT-006,Service,18000.00,INR,Active,Creative design and marketing assets
+PROD-0055,Video Production Service,CAT-006,Service,65000.00,INR,Active,Marketing video production service
+PROD-0056,Branding Consultancy,CAT-006,Project,85000.00,INR,Active,Brand strategy and consultancy project
+PROD-0057,Market Research Service,CAT-006,Project,55000.00,INR,Active,Market research and consumer insights
+PROD-0058,Promotional Merchandise,CAT-006,Unit,350.00,INR,Active,Branded promotional merchandise per unit
+PROD-0059,Public Relations Service,CAT-006,Month,40000.00,INR,Active,Monthly public relations service
+PROD-0060,Event Marketing Service,CAT-006,Event,95000.00,INR,Active,Marketing event planning and execution
+PROD-0061,A4 Copier Paper,CAT-007,Ream,280.00,INR,Active,Standard office printing paper
+PROD-0062,Ballpoint Pen,CAT-007,Unit,12.00,INR,Active,Standard office writing pen
+PROD-0063,Office Notebook,CAT-007,Unit,65.00,INR,Active,Notebook for office documentation
+PROD-0064,Printer Toner Cartridge,CAT-007,Unit,2800.00,INR,Active,Printer toner cartridge replacement
+PROD-0065,Office Printer,CAT-007,Unit,18500.00,INR,Active,Office document printing equipment
+PROD-0066,Stapler,CAT-007,Unit,180.00,INR,Active,Standard office stapler
+PROD-0067,Paper Shredder,CAT-007,Unit,6500.00,INR,Active,Office document shredding equipment
+PROD-0068,File Storage Folder,CAT-007,Unit,45.00,INR,Active,Office document storage folder
+PROD-0069,Whiteboard,CAT-007,Unit,2200.00,INR,Active,Office meeting room whiteboard
+PROD-0070,Office Stationery Kit,CAT-007,Kit,550.00,INR,Active,Assorted office stationery supplies
+PROD-0071,Office Cleaning Service,CAT-008,Month,25000.00,INR,Active,Monthly office cleaning service
+PROD-0072,Electrical Maintenance Service,CAT-008,Service,8500.00,INR,Active,Electrical repair and maintenance service
+PROD-0073,Air Conditioning Maintenance,CAT-008,Service,12000.00,INR,Active,Air conditioning servicing and maintenance
+PROD-0074,Office Furniture,CAT-008,Unit,15000.00,INR,Active,Office desks chairs and furniture
+PROD-0075,Building Security Service,CAT-008,Month,45000.00,INR,Active,Monthly office security service
+PROD-0076,Plumbing Maintenance Service,CAT-008,Service,6500.00,INR,Active,Office plumbing repair service
+PROD-0077,Fire Safety Equipment,CAT-008,Unit,3500.00,INR,Active,Fire safety equipment for office premises
+PROD-0078,Generator Maintenance,CAT-008,Service,18000.00,INR,Active,Generator servicing and maintenance
+PROD-0079,Pest Control Service,CAT-008,Service,4500.00,INR,Active,Office pest control treatment
+PROD-0080,Office Renovation Service,CAT-008,Project,125000.00,INR,Inactive,Simulated office renovation project currently unavailable
+PROD-0081,Management Consulting Service,CAT-009,Project,150000.00,INR,Active,Management consulting project
+PROD-0082,Financial Audit Service,CAT-009,Project,85000.00,INR,Active,External financial audit service
+PROD-0083,Legal Advisory Service,CAT-009,Hour,4500.00,INR,Active,Professional legal advisory per hour
+PROD-0084,Tax Consultancy Service,CAT-009,Project,55000.00,INR,Active,Tax planning and consultancy project
+PROD-0085,Data Analytics Consulting,CAT-009,Project,95000.00,INR,Active,Data analytics consulting engagement
+PROD-0086,Recruitment Consulting,CAT-009,Placement,25000.00,INR,Active,Recruitment consultancy per placement
+PROD-0087,Cybersecurity Assessment,CAT-009,Project,110000.00,INR,Active,Cybersecurity assessment project
+PROD-0088,Process Improvement Consulting,CAT-009,Project,75000.00,INR,Active,Operational process improvement engagement
+PROD-0089,Compliance Audit Service,CAT-009,Project,65000.00,INR,Active,Regulatory compliance audit engagement
+PROD-0090,Training & Development Service,CAT-009,Session,18000.00,INR,Active,Professional employee training session
+PROD-0091,Domestic Flight Booking,CAT-010,Booking,6500.00,INR,Active,Domestic business flight booking
+PROD-0092,International Flight Booking,CAT-010,Booking,35000.00,INR,Active,International business flight booking
+PROD-0093,Hotel Accommodation,CAT-010,Night,4500.00,INR,Active,Standard business hotel accommodation per night
+PROD-0094,Premium Hotel Accommodation,CAT-010,Night,8500.00,INR,Active,Premium business hotel accommodation per night
+PROD-0095,Local Cab Service,CAT-010,Trip,750.00,INR,Active,Local business transportation by cab
+PROD-0096,Airport Transfer Service,CAT-010,Trip,1200.00,INR,Active,Airport pickup and drop service
+PROD-0097,Corporate Travel Management,CAT-010,Month,15000.00,INR,Active,Monthly corporate travel management service
+PROD-0098,Conference Accommodation,CAT-010,Night,6500.00,INR,Active,Conference related accommodation per night
+PROD-0099,Travel Insurance,CAT-010,Policy,1800.00,INR,Active,Travel insurance policy for business travel
+PROD-0100,International Travel Support,CAT-010,Service,12000.00,INR,Inactive,Simulated international travel assistance service currently unavailable

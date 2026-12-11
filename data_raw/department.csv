@@ -1,0 +1,9 @@
+department_id,department_name,department_code,department_head,location_city,location_state,department_status,created_date
+DEPT-001,Technology,TECH,Aarav Mehta,Bengaluru,Karnataka,Active,2022-04-01
+DEPT-002,Operations,OPS,Ishita Rao,Mumbai,Maharashtra,Active,2021-07-15
+DEPT-003,Finance,FIN,Rohan Kapoor,Mumbai,Maharashtra,Active,2021-04-01
+DEPT-004,Human Resources,HR,Ananya Sen,Kolkata,West Bengal,Active,2022-01-10
+DEPT-005,Marketing,MKT,Kabir Malhotra,Bengaluru,Karnataka,Active,2022-06-01
+DEPT-006,Legal & Compliance,LEGAL,Diya Iyer,New Delhi,Delhi,Active,2023-02-20
+DEPT-007,Customer Support,CS,Vihaan Das,Kolkata,West Bengal,Active,2022-09-01
+DEPT-008,Administration,ADMIN,Mira Chatterjee,New Delhi,Delhi,Inactive,2021-11-05

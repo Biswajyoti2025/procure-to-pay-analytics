@@ -1,0 +1,11 @@
+category_id,category_name,category_code,category_group,category_description,category_status
+CAT-001,IT Hardware & Devices,ITHW,Technology,Computers laptops servers and other IT hardware,Active
+CAT-002,Software & SaaS,SOFT,Technology,Software licenses subscriptions and SaaS platforms,Active
+CAT-003,Cloud & Data Centre,CLOUD,Technology,Cloud infrastructure hosting and data centre services,Active
+CAT-004,Telecom & Connectivity,TELE,Technology,Internet connectivity telecom and communication services,Active
+CAT-005,Logistics & Courier,LOGI,Operations,Courier shipping transportation and logistics services,Active
+CAT-006,Marketing & Advertising,MKTG,Marketing,Digital advertising branding campaigns and promotional services,Active
+CAT-007,Office Supplies,OFFS,Corporate Services,Stationery printing and general office consumables,Active
+CAT-008,Facilities & Maintenance,FACI,Corporate Services,Office maintenance repairs housekeeping and facility services,Active
+CAT-009,Professional Services,PROF,Business Services,Consulting auditing legal and professional advisory services,Active
+CAT-010,Travel & Accommodation,TRAV,Corporate Services,Business travel accommodation and related expenses,Active

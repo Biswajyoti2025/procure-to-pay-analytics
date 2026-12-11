@@ -1,0 +1,151 @@
+employee_id,first_name,last_name,department_id,job_title,location_city,employment_status,joining_date
+EMP-0001,Aarav,Sharma,DEPT-001,Software Engineer,Bengaluru,Active,2021-02-07
+EMP-0002,Vivaan,Das,DEPT-002,Operations Analyst,Mumbai,Active,2021-03-16
+EMP-0003,Aditya,Sen,DEPT-003,Financial Analyst,Mumbai,Active,2021-04-22
+EMP-0004,Arjun,Iyer,DEPT-004,HR Executive,Kolkata,Active,2021-05-29
+EMP-0005,Reyansh,Mehta,DEPT-005,Marketing Analyst,Bengaluru,Active,2021-07-05
+EMP-0006,Ayaan,Rao,DEPT-006,Compliance Analyst,New Delhi,Active,2021-08-11
+EMP-0007,Krishna,Kapoor,DEPT-007,Customer Support Associate,Kolkata,Active,2021-09-17
+EMP-0008,Ishaan,Malhotra,DEPT-008,Administrative Executive,New Delhi,Active,2021-10-24
+EMP-0009,Shaurya,Chatterjee,DEPT-001,IT Support Analyst,Bengaluru,Active,2021-11-30
+EMP-0010,Atharv,Mukherjee,DEPT-002,Procurement Executive,Mumbai,Active,2022-01-06
+EMP-0011,Ananya,Banerjee,DEPT-003,Accounts Executive,Mumbai,Active,2022-02-12
+EMP-0012,Diya,Gupta,DEPT-004,Talent Acquisition Associate,Kolkata,Active,2022-03-21
+EMP-0013,Isha,Verma,DEPT-005,Digital Marketing Executive,Bengaluru,Active,2022-04-27
+EMP-0014,Aadhya,Nair,DEPT-006,Legal Associate,New Delhi,Active,2022-06-03
+EMP-0015,Saanvi,Patel,DEPT-007,Quality Analyst,Kolkata,Active,2022-07-10
+EMP-0016,Aarohi,Khan,DEPT-008,Facilities Coordinator,New Delhi,Active,2022-08-16
+EMP-0017,Myra,Bose,DEPT-001,Systems Analyst,Bengaluru,Active,2022-09-22
+EMP-0018,Anika,Dutta,DEPT-002,Logistics Coordinator,Mumbai,Active,2022-10-29
+EMP-0019,Kiara,Joshi,DEPT-003,Finance Associate,Mumbai,Active,2022-12-04
+EMP-0020,Riya,Agarwal,DEPT-004,HR Operations Analyst,Kolkata,Active,2023-01-10
+EMP-0021,Rahul,Roy,DEPT-005,Brand Associate,Bengaluru,Active,2023-02-16
+EMP-0022,Rohan,Sinha,DEPT-006,Risk & Compliance Executive,New Delhi,Active,2023-03-25
+EMP-0023,Karan,Menon,DEPT-007,Customer Experience Executive,Kolkata,Active,2023-04-30
+EMP-0024,Kabir,Kulkarni,DEPT-008,Office Operations Associate,New Delhi,Active,2023-06-06
+EMP-0025,Neha,Mitra,DEPT-001,Cloud Operations Associate,Bengaluru,Active,2023-07-12
+EMP-0026,Priya,Sharma,DEPT-002,Process Associate,Mumbai,Active,2023-08-18
+EMP-0027,Pooja,Das,DEPT-003,Accounts Payable Analyst,Mumbai,Active,2023-09-24
+EMP-0028,Sneha,Sen,DEPT-004,HR Executive,Kolkata,Active,2023-10-31
+EMP-0029,Nikhil,Iyer,DEPT-005,Marketing Analyst,Bengaluru,Active,2023-12-06
+EMP-0030,Siddharth,Mehta,DEPT-006,Compliance Analyst,New Delhi,Active,2024-01-11
+EMP-0031,Aarav,Rao,DEPT-007,Customer Support Associate,Kolkata,Active,2024-02-17
+EMP-0032,Vivaan,Kapoor,DEPT-008,Administrative Executive,New Delhi,Active,2024-03-25
+EMP-0033,Aditya,Malhotra,DEPT-001,Software Engineer,Bengaluru,Active,2024-04-30
+EMP-0034,Arjun,Chatterjee,DEPT-002,Operations Analyst,Mumbai,Active,2024-06-05
+EMP-0035,Reyansh,Mukherjee,DEPT-003,Financial Analyst,Mumbai,Active,2024-07-11
+EMP-0036,Ayaan,Banerjee,DEPT-004,HR Executive,Kolkata,Active,2024-08-17
+EMP-0037,Krishna,Gupta,DEPT-005,Marketing Analyst,Bengaluru,Active,2024-09-23
+EMP-0038,Ishaan,Verma,DEPT-006,Legal Associate,New Delhi,Active,2024-10-30
+EMP-0039,Shaurya,Nair,DEPT-007,Quality Analyst,Kolkata,Active,2024-12-05
+EMP-0040,Atharv,Patel,DEPT-008,Facilities Coordinator,New Delhi,Active,2025-01-10
+EMP-0041,Ananya,Khan,DEPT-001,IT Support Analyst,Bengaluru,Active,2025-02-15
+EMP-0042,Diya,Bose,DEPT-002,Procurement Executive,Mumbai,Active,2025-03-23
+EMP-0043,Isha,Dutta,DEPT-003,Accounts Executive,Mumbai,Active,2025-04-28
+EMP-0044,Aadhya,Joshi,DEPT-004,Talent Acquisition Associate,Kolkata,Active,2025-06-03
+EMP-0045,Saanvi,Agarwal,DEPT-005,Digital Marketing Executive,Bengaluru,Active,2025-07-09
+EMP-0046,Aarohi,Roy,DEPT-006,Compliance Analyst,New Delhi,Active,2025-08-15
+EMP-0047,Myra,Sinha,DEPT-007,Customer Support Associate,Kolkata,Active,2025-09-21
+EMP-0048,Anika,Menon,DEPT-008,Administrative Executive,New Delhi,Active,2025-10-28
+EMP-0049,Kiara,Kulkarni,DEPT-001,Systems Analyst,Bengaluru,Active,2025-12-03
+EMP-0050,Riya,Mitra,DEPT-002,Logistics Coordinator,Mumbai,Active,2021-01-17
+EMP-0051,Rahul,Sharma,DEPT-003,Finance Associate,Mumbai,Active,2021-02-23
+EMP-0052,Rohan,Das,DEPT-004,HR Operations Analyst,Kolkata,Active,2021-04-01
+EMP-0053,Karan,Sen,DEPT-005,Brand Associate,Bengaluru,Active,2021-05-07
+EMP-0054,Kabir,Iyer,DEPT-006,Legal Associate,New Delhi,Active,2021-06-13
+EMP-0055,Neha,Mehta,DEPT-007,Quality Analyst,Kolkata,Active,2021-07-19
+EMP-0056,Priya,Rao,DEPT-008,Office Operations Associate,New Delhi,Active,2021-08-26
+EMP-0057,Pooja,Kapoor,DEPT-001,Cloud Operations Associate,Bengaluru,Active,2021-10-01
+EMP-0058,Sneha,Malhotra,DEPT-002,Process Associate,Mumbai,Active,2021-11-06
+EMP-0059,Nikhil,Chatterjee,DEPT-003,Accounts Payable Analyst,Mumbai,Active,2021-12-12
+EMP-0060,Siddharth,Mukherjee,DEPT-004,HR Executive,Kolkata,Active,2022-01-18
+EMP-0061,Aarav,Banerjee,DEPT-005,Marketing Analyst,Bengaluru,Active,2022-02-24
+EMP-0062,Vivaan,Gupta,DEPT-006,Risk & Compliance Executive,New Delhi,Active,2022-04-02
+EMP-0063,Aditya,Verma,DEPT-007,Customer Experience Executive,Kolkata,Active,2022-05-08
+EMP-0064,Arjun,Nair,DEPT-008,Facilities Coordinator,New Delhi,Active,2022-06-14
+EMP-0065,Reyansh,Patel,DEPT-001,Software Engineer,Bengaluru,Active,2022-07-20
+EMP-0066,Ayaan,Khan,DEPT-002,Operations Analyst,Mumbai,Active,2022-08-27
+EMP-0067,Krishna,Bose,DEPT-003,Financial Analyst,Mumbai,Active,2022-10-02
+EMP-0068,Ishaan,Dutta,DEPT-004,Talent Acquisition Associate,Kolkata,Active,2022-11-07
+EMP-0069,Shaurya,Joshi,DEPT-005,Digital Marketing Executive,Bengaluru,Active,2022-12-13
+EMP-0070,Atharv,Agarwal,DEPT-006,Compliance Analyst,New Delhi,Active,2023-01-19
+EMP-0071,Ananya,Roy,DEPT-007,Customer Support Associate,Kolkata,Active,2023-02-25
+EMP-0072,Diya,Sinha,DEPT-008,Administrative Executive,New Delhi,Active,2023-04-03
+EMP-0073,Isha,Menon,DEPT-001,IT Support Analyst,Bengaluru,Active,2023-05-09
+EMP-0074,Aadhya,Kulkarni,DEPT-002,Procurement Executive,Mumbai,Active,2023-06-15
+EMP-0075,Saanvi,Mitra,DEPT-003,Accounts Executive,Mumbai,Active,2023-07-21
+EMP-0076,Aarohi,Sharma,DEPT-004,HR Operations Analyst,Kolkata,Active,2023-08-28
+EMP-0077,Myra,Das,DEPT-005,Brand Associate,Bengaluru,Active,2023-10-03
+EMP-0078,Anika,Sen,DEPT-006,Legal Associate,New Delhi,Active,2023-11-08
+EMP-0079,Kiara,Iyer,DEPT-007,Quality Analyst,Kolkata,Active,2023-12-14
+EMP-0080,Riya,Mehta,DEPT-008,Office Operations Associate,New Delhi,Active,2024-01-20
+EMP-0081,Rahul,Rao,DEPT-001,Systems Analyst,Bengaluru,Active,2024-02-26
+EMP-0082,Rohan,Kapoor,DEPT-002,Logistics Coordinator,Mumbai,Active,2024-04-03
+EMP-0083,Karan,Malhotra,DEPT-003,Finance Associate,Mumbai,Active,2024-05-09
+EMP-0084,Kabir,Chatterjee,DEPT-004,HR Executive,Kolkata,Active,2024-06-15
+EMP-0085,Neha,Mukherjee,DEPT-005,Marketing Analyst,Bengaluru,Active,2024-07-21
+EMP-0086,Priya,Banerjee,DEPT-006,Risk & Compliance Executive,New Delhi,Active,2024-08-28
+EMP-0087,Pooja,Gupta,DEPT-007,Customer Experience Executive,Kolkata,Active,2024-10-03
+EMP-0088,Sneha,Verma,DEPT-008,Administrative Executive,New Delhi,Active,2024-11-08
+EMP-0089,Nikhil,Nair,DEPT-001,Cloud Operations Associate,Bengaluru,Active,2024-12-14
+EMP-0090,Siddharth,Patel,DEPT-002,Process Associate,Mumbai,Active,2025-01-20
+EMP-0091,Aarav,Khan,DEPT-003,Accounts Payable Analyst,Mumbai,Active,2025-02-26
+EMP-0092,Vivaan,Bose,DEPT-004,Talent Acquisition Associate,Kolkata,Active,2025-04-04
+EMP-0093,Aditya,Dutta,DEPT-005,Digital Marketing Executive,Bengaluru,Active,2025-05-10
+EMP-0094,Arjun,Joshi,DEPT-006,Compliance Analyst,New Delhi,Active,2025-06-16
+EMP-0095,Reyansh,Agarwal,DEPT-007,Customer Support Associate,Kolkata,Active,2025-07-22
+EMP-0096,Ayaan,Roy,DEPT-008,Facilities Coordinator,New Delhi,Active,2025-08-29
+EMP-0097,Krishna,Sinha,DEPT-001,Software Engineer,Bengaluru,Active,2025-10-04
+EMP-0098,Ishaan,Menon,DEPT-002,Operations Analyst,Mumbai,Active,2025-11-09
+EMP-0099,Shaurya,Kulkarni,DEPT-003,Financial Analyst,Mumbai,Active,2025-12-15
+EMP-0100,Atharv,Mitra,DEPT-004,HR Executive,Kolkata,Active,2021-01-26
+EMP-0101,Ananya,Sharma,DEPT-005,Marketing Analyst,Bengaluru,Active,2021-03-04
+EMP-0102,Diya,Das,DEPT-006,Legal Associate,New Delhi,Active,2021-04-10
+EMP-0103,Isha,Sen,DEPT-007,Quality Analyst,Kolkata,Active,2021-05-16
+EMP-0104,Aadhya,Iyer,DEPT-008,Administrative Executive,New Delhi,Active,2021-06-22
+EMP-0105,Saanvi,Mehta,DEPT-001,IT Support Analyst,Bengaluru,Active,2021-07-29
+EMP-0106,Aarohi,Rao,DEPT-002,Procurement Executive,Mumbai,Active,2021-09-03
+EMP-0107,Myra,Kapoor,DEPT-003,Accounts Executive,Mumbai,Active,2021-10-09
+EMP-0108,Anika,Malhotra,DEPT-004,HR Operations Analyst,Kolkata,Active,2021-11-15
+EMP-0109,Kiara,Chatterjee,DEPT-005,Brand Associate,Bengaluru,Active,2021-12-21
+EMP-0110,Riya,Mukherjee,DEPT-006,Risk & Compliance Executive,New Delhi,Active,2022-01-27
+EMP-0111,Rahul,Banerjee,DEPT-007,Customer Experience Executive,Kolkata,Active,2022-03-05
+EMP-0112,Rohan,Gupta,DEPT-008,Facilities Coordinator,New Delhi,Active,2022-04-11
+EMP-0113,Karan,Verma,DEPT-001,Systems Analyst,Bengaluru,Active,2022-05-17
+EMP-0114,Kabir,Nair,DEPT-002,Logistics Coordinator,Mumbai,Active,2022-06-23
+EMP-0115,Neha,Patel,DEPT-003,Finance Associate,Mumbai,Active,2022-07-30
+EMP-0116,Priya,Khan,DEPT-004,Talent Acquisition Associate,Kolkata,Active,2022-09-04
+EMP-0117,Pooja,Bose,DEPT-005,Digital Marketing Executive,Bengaluru,Active,2022-10-10
+EMP-0118,Sneha,Dutta,DEPT-006,Compliance Analyst,New Delhi,Active,2022-11-16
+EMP-0119,Nikhil,Joshi,DEPT-007,Customer Support Associate,Kolkata,Active,2022-12-22
+EMP-0120,Siddharth,Agarwal,DEPT-008,Office Operations Associate,New Delhi,Active,2023-01-28
+EMP-0121,Aarav,Roy,DEPT-001,Cloud Operations Associate,Bengaluru,Active,2023-03-06
+EMP-0122,Vivaan,Sinha,DEPT-002,Process Associate,Mumbai,Active,2023-04-12
+EMP-0123,Aditya,Menon,DEPT-003,Accounts Payable Analyst,Mumbai,Active,2023-05-18
+EMP-0124,Arjun,Kulkarni,DEPT-004,HR Executive,Kolkata,Active,2023-06-24
+EMP-0125,Reyansh,Mitra,DEPT-005,Marketing Analyst,Bengaluru,Active,2023-07-31
+EMP-0126,Ayaan,Sharma,DEPT-006,Legal Associate,New Delhi,Active,2023-09-05
+EMP-0127,Krishna,Das,DEPT-007,Quality Analyst,Kolkata,Active,2023-10-11
+EMP-0128,Ishaan,Sen,DEPT-008,Administrative Executive,New Delhi,Active,2023-11-17
+EMP-0129,Shaurya,Iyer,DEPT-001,Software Engineer,Bengaluru,Active,2023-12-23
+EMP-0130,Atharv,Mehta,DEPT-002,Operations Analyst,Mumbai,Active,2024-01-29
+EMP-0131,Ananya,Rao,DEPT-003,Financial Analyst,Mumbai,Inactive,2024-03-06
+EMP-0132,Diya,Kapoor,DEPT-004,HR Operations Analyst,Kolkata,Inactive,2024-04-12
+EMP-0133,Isha,Malhotra,DEPT-005,Brand Associate,Bengaluru,Inactive,2024-05-18
+EMP-0134,Aadhya,Chatterjee,DEPT-006,Risk & Compliance Executive,New Delhi,Inactive,2024-06-24
+EMP-0135,Saanvi,Mukherjee,DEPT-007,Customer Experience Executive,Kolkata,Inactive,2024-07-31
+EMP-0136,Aarohi,Banerjee,DEPT-008,Facilities Coordinator,New Delhi,Inactive,2024-09-05
+EMP-0137,Myra,Gupta,DEPT-001,IT Support Analyst,Bengaluru,Inactive,2024-10-11
+EMP-0138,Anika,Verma,DEPT-002,Procurement Executive,Mumbai,Inactive,2024-11-17
+EMP-0139,Kiara,Nair,DEPT-003,Accounts Executive,Mumbai,Inactive,2024-12-23
+EMP-0140,Riya,Patel,DEPT-004,Talent Acquisition Associate,Kolkata,Inactive,2025-01-29
+EMP-0141,Rahul,Khan,DEPT-005,Digital Marketing Executive,Bengaluru,Inactive,2025-03-07
+EMP-0142,Rohan,Bose,DEPT-006,Compliance Analyst,New Delhi,Inactive,2025-04-13
+EMP-0143,Karan,Dutta,DEPT-007,Customer Support Associate,Kolkata,On Leave,2025-05-19
+EMP-0144,Kabir,Joshi,DEPT-008,Administrative Executive,New Delhi,On Leave,2025-06-25
+EMP-0145,Neha,Agarwal,DEPT-001,Systems Analyst,Bengaluru,On Leave,2025-08-01
+EMP-0146,Priya,Roy,DEPT-002,Logistics Coordinator,Mumbai,On Leave,2025-09-06
+EMP-0147,Pooja,Sinha,DEPT-003,Finance Associate,Mumbai,On Leave,2025-10-12
+EMP-0148,Sneha,Menon,DEPT-004,HR Executive,Kolkata,On Leave,2025-11-18
+EMP-0149,Nikhil,Kulkarni,DEPT-005,Marketing Analyst,Bengaluru,On Leave,2025-12-24
+EMP-0150,Siddharth,Mitra,DEPT-006,Legal Associate,New Delhi,On Leave,2021-01-30

@@ -1,0 +1,101 @@
+﻿vendor_id,vendor_name,vendor_type,city,state,country,contact_email,contact_phone,tax_identifier,payment_terms_days,onboarding_date,vendor_status,risk_rating
+VEN-0001,Fictional Vendor 001 - Manufacturer,Manufacturer,Kolkata,West Bengal,India,vendor001@example.com,+91-00000-00001,SYNTH-GST-0001,15,2021-01-18,Active,Low
+VEN-0002,Fictional Vendor 002 - Distributor,Distributor,Mumbai,Maharashtra,India,vendor002@example.com,+91-00000-00002,SYNTH-GST-0002,30,2021-02-04,Active,Medium
+VEN-0003,Fictional Vendor 003 - Technology Service Provider,Technology Service Provider,Bengaluru,Karnataka,India,vendor003@example.com,+91-00000-00003,SYNTH-GST-0003,45,2021-02-21,Active,High
+VEN-0004,Fictional Vendor 004 - Logistics Provider,Logistics Provider,New Delhi,Delhi,India,vendor004@example.com,+91-00000-00004,SYNTH-GST-0004,60,2021-03-10,Active,Low
+VEN-0005,Fictional Vendor 005 - Professional Services,Professional Services,Hyderabad,Telangana,India,vendor005@example.com,+91-00000-00005,SYNTH-GST-0005,15,2021-03-27,Active,Medium
+VEN-0006,Fictional Vendor 006 - Facilities Supplier,Facilities Supplier,Chennai,Tamil Nadu,India,vendor006@example.com,+91-00000-00006,SYNTH-GST-0006,30,2021-04-13,Active,High
+VEN-0007,Fictional Vendor 007 - Manufacturer,Manufacturer,Pune,Maharashtra,India,vendor007@example.com,+91-00000-00007,SYNTH-GST-0007,45,2021-04-30,Under Review,Low
+VEN-0008,Fictional Vendor 008 - Distributor,Distributor,Ahmedabad,Gujarat,India,vendor008@example.com,+91-00000-00008,SYNTH-GST-0008,60,2021-05-17,Active,Medium
+VEN-0009,Fictional Vendor 009 - Technology Service Provider,Technology Service Provider,Jaipur,Rajasthan,India,vendor009@example.com,+91-00000-00009,SYNTH-GST-0009,15,2021-06-03,Active,High
+VEN-0010,Fictional Vendor 010 - Logistics Provider,Logistics Provider,Bhubaneswar,Odisha,India,vendor010@example.com,+91-00000-00010,SYNTH-GST-0010,30,2021-06-20,Inactive,Low
+VEN-0011,Fictional Vendor 011 - Professional Services,Professional Services,Lucknow,Uttar Pradesh,India,vendor011@example.com,+91-00000-00011,SYNTH-GST-0011,45,2021-07-07,Active,Medium
+VEN-0012,Fictional Vendor 012 - Facilities Supplier,Facilities Supplier,Guwahati,Assam,India,vendor012@example.com,+91-00000-00012,SYNTH-GST-0012,60,2021-07-24,Active,High
+VEN-0013,Fictional Vendor 013 - Manufacturer,Manufacturer,Indore,Madhya Pradesh,India,vendor013@example.com,+91-00000-00013,SYNTH-GST-0013,15,2021-08-10,Active,Low
+VEN-0014,Fictional Vendor 014 - Distributor,Distributor,Kochi,Kerala,India,vendor014@example.com,+91-00000-00014,SYNTH-GST-0014,30,2021-08-27,Active,Medium
+VEN-0015,Fictional Vendor 015 - Technology Service Provider,Technology Service Provider,Coimbatore,Tamil Nadu,India,vendor015@example.com,+91-00000-00015,SYNTH-GST-0015,45,2021-09-13,Active,High
+VEN-0016,Fictional Vendor 016 - Logistics Provider,Logistics Provider,Nagpur,Maharashtra,India,vendor016@example.com,+91-00000-00016,SYNTH-GST-0016,60,2021-09-30,Active,Low
+VEN-0017,Fictional Vendor 017 - Professional Services,Professional Services,Kolkata,West Bengal,India,vendor017@example.com,+91-00000-00017,SYNTH-GST-0017,15,2021-10-17,Under Review,Medium
+VEN-0018,Fictional Vendor 018 - Facilities Supplier,Facilities Supplier,Mumbai,Maharashtra,India,vendor018@example.com,+91-00000-00018,SYNTH-GST-0018,30,2021-11-03,Active,High
+VEN-0019,Fictional Vendor 019 - Manufacturer,Manufacturer,Bengaluru,Karnataka,India,vendor019@example.com,+91-00000-00019,SYNTH-GST-0019,45,2021-11-20,Active,Low
+VEN-0020,Fictional Vendor 020 - Distributor,Distributor,New Delhi,Delhi,India,vendor020@example.com,+91-00000-00020,SYNTH-GST-0020,60,2021-12-07,Inactive,Medium
+VEN-0021,Fictional Vendor 021 - Technology Service Provider,Technology Service Provider,Hyderabad,Telangana,India,vendor021@example.com,+91-00000-00021,SYNTH-GST-0021,15,2021-12-24,Active,High
+VEN-0022,Fictional Vendor 022 - Logistics Provider,Logistics Provider,Chennai,Tamil Nadu,India,vendor022@example.com,+91-00000-00022,SYNTH-GST-0022,30,2022-01-10,Active,Low
+VEN-0023,Fictional Vendor 023 - Professional Services,Professional Services,Pune,Maharashtra,India,vendor023@example.com,+91-00000-00023,SYNTH-GST-0023,45,2022-01-27,Active,Medium
+VEN-0024,Fictional Vendor 024 - Facilities Supplier,Facilities Supplier,Ahmedabad,Gujarat,India,vendor024@example.com,+91-00000-00024,SYNTH-GST-0024,60,2022-02-13,Active,High
+VEN-0025,Fictional Vendor 025 - Manufacturer,Manufacturer,Jaipur,Rajasthan,India,vendor025@example.com,+91-00000-00025,SYNTH-GST-0025,15,2022-03-02,Active,Low
+VEN-0026,Fictional Vendor 026 - Distributor,Distributor,Bhubaneswar,Odisha,India,vendor026@example.com,+91-00000-00026,SYNTH-GST-0026,30,2022-03-19,Active,Medium
+VEN-0027,Fictional Vendor 027 - Technology Service Provider,Technology Service Provider,Lucknow,Uttar Pradesh,India,vendor027@example.com,+91-00000-00027,SYNTH-GST-0027,45,2022-04-05,Under Review,High
+VEN-0028,Fictional Vendor 028 - Logistics Provider,Logistics Provider,Guwahati,Assam,India,vendor028@example.com,+91-00000-00028,SYNTH-GST-0028,60,2022-04-22,Active,Low
+VEN-0029,Fictional Vendor 029 - Professional Services,Professional Services,Indore,Madhya Pradesh,India,vendor029@example.com,+91-00000-00029,SYNTH-GST-0029,15,2022-05-09,Active,Medium
+VEN-0030,Fictional Vendor 030 - Facilities Supplier,Facilities Supplier,Kochi,Kerala,India,vendor030@example.com,+91-00000-00030,SYNTH-GST-0030,30,2022-05-26,Inactive,High
+VEN-0031,Fictional Vendor 031 - Manufacturer,Manufacturer,Coimbatore,Tamil Nadu,India,vendor031@example.com,+91-00000-00031,SYNTH-GST-0031,45,2022-06-12,Active,Low
+VEN-0032,Fictional Vendor 032 - Distributor,Distributor,Nagpur,Maharashtra,India,vendor032@example.com,+91-00000-00032,SYNTH-GST-0032,60,2022-06-29,Active,Medium
+VEN-0033,Fictional Vendor 033 - Technology Service Provider,Technology Service Provider,Kolkata,West Bengal,India,vendor033@example.com,+91-00000-00033,SYNTH-GST-0033,15,2022-07-16,Active,High
+VEN-0034,Fictional Vendor 034 - Logistics Provider,Logistics Provider,Mumbai,Maharashtra,India,vendor034@example.com,+91-00000-00034,SYNTH-GST-0034,30,2022-08-02,Active,Low
+VEN-0035,Fictional Vendor 035 - Professional Services,Professional Services,Bengaluru,Karnataka,India,vendor035@example.com,+91-00000-00035,SYNTH-GST-0035,45,2022-08-19,Active,Medium
+VEN-0036,Fictional Vendor 036 - Facilities Supplier,Facilities Supplier,New Delhi,Delhi,India,vendor036@example.com,+91-00000-00036,SYNTH-GST-0036,60,2022-09-05,Active,High
+VEN-0037,Fictional Vendor 037 - Manufacturer,Manufacturer,Hyderabad,Telangana,India,vendor037@example.com,+91-00000-00037,SYNTH-GST-0037,15,2022-09-22,Under Review,Low
+VEN-0038,Fictional Vendor 038 - Distributor,Distributor,Chennai,Tamil Nadu,India,vendor038@example.com,+91-00000-00038,SYNTH-GST-0038,30,2022-10-09,Active,Medium
+VEN-0039,Fictional Vendor 039 - Technology Service Provider,Technology Service Provider,Pune,Maharashtra,India,vendor039@example.com,+91-00000-00039,SYNTH-GST-0039,45,2022-10-26,Active,High
+VEN-0040,Fictional Vendor 040 - Logistics Provider,Logistics Provider,Ahmedabad,Gujarat,India,vendor040@example.com,+91-00000-00040,SYNTH-GST-0040,60,2022-11-12,Inactive,Low
+VEN-0041,Fictional Vendor 041 - Professional Services,Professional Services,Jaipur,Rajasthan,India,vendor041@example.com,+91-00000-00041,SYNTH-GST-0041,15,2022-11-29,Active,Medium
+VEN-0042,Fictional Vendor 042 - Facilities Supplier,Facilities Supplier,Bhubaneswar,Odisha,India,vendor042@example.com,+91-00000-00042,SYNTH-GST-0042,30,2022-12-16,Active,High
+VEN-0043,Fictional Vendor 043 - Manufacturer,Manufacturer,Lucknow,Uttar Pradesh,India,vendor043@example.com,+91-00000-00043,SYNTH-GST-0043,45,2023-01-02,Active,Low
+VEN-0044,Fictional Vendor 044 - Distributor,Distributor,Guwahati,Assam,India,vendor044@example.com,+91-00000-00044,SYNTH-GST-0044,60,2023-01-19,Active,Medium
+VEN-0045,Fictional Vendor 045 - Technology Service Provider,Technology Service Provider,Indore,Madhya Pradesh,India,vendor045@example.com,+91-00000-00045,SYNTH-GST-0045,15,2023-02-05,Active,High
+VEN-0046,Fictional Vendor 046 - Logistics Provider,Logistics Provider,Kochi,Kerala,India,vendor046@example.com,+91-00000-00046,SYNTH-GST-0046,30,2023-02-22,Active,Low
+VEN-0047,Fictional Vendor 047 - Professional Services,Professional Services,Coimbatore,Tamil Nadu,India,vendor047@example.com,+91-00000-00047,SYNTH-GST-0047,45,2023-03-11,Under Review,Medium
+VEN-0048,Fictional Vendor 048 - Facilities Supplier,Facilities Supplier,Nagpur,Maharashtra,India,vendor048@example.com,+91-00000-00048,SYNTH-GST-0048,60,2023-03-28,Active,High
+VEN-0049,Fictional Vendor 049 - Manufacturer,Manufacturer,Kolkata,West Bengal,India,vendor049@example.com,+91-00000-00049,SYNTH-GST-0049,15,2023-04-14,Active,Low
+VEN-0050,Fictional Vendor 050 - Distributor,Distributor,Mumbai,Maharashtra,India,vendor050@example.com,+91-00000-00050,SYNTH-GST-0050,30,2023-05-01,Inactive,Medium
+VEN-0051,Fictional Vendor 051 - Technology Service Provider,Technology Service Provider,Bengaluru,Karnataka,India,vendor051@example.com,+91-00000-00051,SYNTH-GST-0051,45,2023-05-18,Active,High
+VEN-0052,Fictional Vendor 052 - Logistics Provider,Logistics Provider,New Delhi,Delhi,India,vendor052@example.com,+91-00000-00052,SYNTH-GST-0052,60,2023-06-04,Active,Low
+VEN-0053,Fictional Vendor 053 - Professional Services,Professional Services,Hyderabad,Telangana,India,vendor053@example.com,+91-00000-00053,SYNTH-GST-0053,15,2023-06-21,Active,Medium
+VEN-0054,Fictional Vendor 054 - Facilities Supplier,Facilities Supplier,Chennai,Tamil Nadu,India,vendor054@example.com,+91-00000-00054,SYNTH-GST-0054,30,2023-07-08,Active,High
+VEN-0055,Fictional Vendor 055 - Manufacturer,Manufacturer,Pune,Maharashtra,India,vendor055@example.com,+91-00000-00055,SYNTH-GST-0055,45,2023-07-25,Active,Low
+VEN-0056,Fictional Vendor 056 - Distributor,Distributor,Ahmedabad,Gujarat,India,vendor056@example.com,+91-00000-00056,SYNTH-GST-0056,60,2023-08-11,Active,Medium
+VEN-0057,Fictional Vendor 057 - Technology Service Provider,Technology Service Provider,Jaipur,Rajasthan,India,vendor057@example.com,+91-00000-00057,SYNTH-GST-0057,15,2023-08-28,Under Review,High
+VEN-0058,Fictional Vendor 058 - Logistics Provider,Logistics Provider,Bhubaneswar,Odisha,India,vendor058@example.com,+91-00000-00058,SYNTH-GST-0058,30,2023-09-14,Active,Low
+VEN-0059,Fictional Vendor 059 - Professional Services,Professional Services,Lucknow,Uttar Pradesh,India,vendor059@example.com,+91-00000-00059,SYNTH-GST-0059,45,2023-10-01,Active,Medium
+VEN-0060,Fictional Vendor 060 - Facilities Supplier,Facilities Supplier,Guwahati,Assam,India,vendor060@example.com,+91-00000-00060,SYNTH-GST-0060,60,2023-10-18,Inactive,High
+VEN-0061,Fictional Vendor 061 - Manufacturer,Manufacturer,Indore,Madhya Pradesh,India,vendor061@example.com,+91-00000-00061,SYNTH-GST-0061,15,2023-11-04,Active,Low
+VEN-0062,Fictional Vendor 062 - Distributor,Distributor,Kochi,Kerala,India,vendor062@example.com,+91-00000-00062,SYNTH-GST-0062,30,2023-11-21,Active,Medium
+VEN-0063,Fictional Vendor 063 - Technology Service Provider,Technology Service Provider,Coimbatore,Tamil Nadu,India,vendor063@example.com,+91-00000-00063,SYNTH-GST-0063,45,2023-12-08,Active,High
+VEN-0064,Fictional Vendor 064 - Logistics Provider,Logistics Provider,Nagpur,Maharashtra,India,vendor064@example.com,+91-00000-00064,SYNTH-GST-0064,60,2023-12-25,Active,Low
+VEN-0065,Fictional Vendor 065 - Professional Services,Professional Services,Kolkata,West Bengal,India,vendor065@example.com,+91-00000-00065,SYNTH-GST-0065,15,2024-01-11,Active,Medium
+VEN-0066,Fictional Vendor 066 - Facilities Supplier,Facilities Supplier,Mumbai,Maharashtra,India,vendor066@example.com,+91-00000-00066,SYNTH-GST-0066,30,2024-01-28,Active,High
+VEN-0067,Fictional Vendor 067 - Manufacturer,Manufacturer,Bengaluru,Karnataka,India,vendor067@example.com,+91-00000-00067,SYNTH-GST-0067,45,2024-02-14,Under Review,Low
+VEN-0068,Fictional Vendor 068 - Distributor,Distributor,New Delhi,Delhi,India,vendor068@example.com,+91-00000-00068,SYNTH-GST-0068,60,2024-03-02,Active,Medium
+VEN-0069,Fictional Vendor 069 - Technology Service Provider,Technology Service Provider,Hyderabad,Telangana,India,vendor069@example.com,+91-00000-00069,SYNTH-GST-0069,15,2024-03-19,Active,High
+VEN-0070,Fictional Vendor 070 - Logistics Provider,Logistics Provider,Chennai,Tamil Nadu,India,vendor070@example.com,+91-00000-00070,SYNTH-GST-0070,30,2024-04-05,Inactive,Low
+VEN-0071,Fictional Vendor 071 - Professional Services,Professional Services,Pune,Maharashtra,India,vendor071@example.com,+91-00000-00071,SYNTH-GST-0071,45,2024-04-22,Active,Medium
+VEN-0072,Fictional Vendor 072 - Facilities Supplier,Facilities Supplier,Ahmedabad,Gujarat,India,vendor072@example.com,+91-00000-00072,SYNTH-GST-0072,60,2024-05-09,Active,High
+VEN-0073,Fictional Vendor 073 - Manufacturer,Manufacturer,Jaipur,Rajasthan,India,vendor073@example.com,+91-00000-00073,SYNTH-GST-0073,15,2024-05-26,Active,Low
+VEN-0074,Fictional Vendor 074 - Distributor,Distributor,Bhubaneswar,Odisha,India,vendor074@example.com,+91-00000-00074,SYNTH-GST-0074,30,2024-06-12,Active,Medium
+VEN-0075,Fictional Vendor 075 - Technology Service Provider,Technology Service Provider,Lucknow,Uttar Pradesh,India,vendor075@example.com,+91-00000-00075,SYNTH-GST-0075,45,2024-06-29,Active,High
+VEN-0076,Fictional Vendor 076 - Logistics Provider,Logistics Provider,Guwahati,Assam,India,vendor076@example.com,+91-00000-00076,SYNTH-GST-0076,60,2024-07-16,Active,Low
+VEN-0077,Fictional Vendor 077 - Professional Services,Professional Services,Indore,Madhya Pradesh,India,vendor077@example.com,+91-00000-00077,SYNTH-GST-0077,15,2024-08-02,Under Review,Medium
+VEN-0078,Fictional Vendor 078 - Facilities Supplier,Facilities Supplier,Kochi,Kerala,India,vendor078@example.com,+91-00000-00078,SYNTH-GST-0078,30,2024-08-19,Active,High
+VEN-0079,Fictional Vendor 079 - Manufacturer,Manufacturer,Coimbatore,Tamil Nadu,India,vendor079@example.com,+91-00000-00079,SYNTH-GST-0079,45,2024-09-05,Active,Low
+VEN-0080,Fictional Vendor 080 - Distributor,Distributor,Nagpur,Maharashtra,India,vendor080@example.com,+91-00000-00080,SYNTH-GST-0080,60,2024-09-22,Inactive,Medium
+VEN-0081,Fictional Vendor 081 - Technology Service Provider,Technology Service Provider,Kolkata,West Bengal,India,vendor081@example.com,+91-00000-00081,SYNTH-GST-0081,15,2024-10-09,Active,High
+VEN-0082,Fictional Vendor 082 - Logistics Provider,Logistics Provider,Mumbai,Maharashtra,India,vendor082@example.com,+91-00000-00082,SYNTH-GST-0082,30,2024-10-26,Active,Low
+VEN-0083,Fictional Vendor 083 - Professional Services,Professional Services,Bengaluru,Karnataka,India,vendor083@example.com,+91-00000-00083,SYNTH-GST-0083,45,2024-11-12,Active,Medium
+VEN-0084,Fictional Vendor 084 - Facilities Supplier,Facilities Supplier,New Delhi,Delhi,India,vendor084@example.com,+91-00000-00084,SYNTH-GST-0084,60,2024-11-29,Active,High
+VEN-0085,Fictional Vendor 085 - Manufacturer,Manufacturer,Hyderabad,Telangana,India,vendor085@example.com,+91-00000-00085,SYNTH-GST-0085,15,2024-12-16,Active,Low
+VEN-0086,Fictional Vendor 086 - Distributor,Distributor,Chennai,Tamil Nadu,India,vendor086@example.com,+91-00000-00086,SYNTH-GST-0086,30,2025-01-02,Active,Medium
+VEN-0087,Fictional Vendor 087 - Technology Service Provider,Technology Service Provider,Pune,Maharashtra,India,vendor087@example.com,+91-00000-00087,SYNTH-GST-0087,45,2025-01-19,Under Review,High
+VEN-0088,Fictional Vendor 088 - Logistics Provider,Logistics Provider,Ahmedabad,Gujarat,India,vendor088@example.com,+91-00000-00088,SYNTH-GST-0088,60,2025-02-05,Active,Low
+VEN-0089,Fictional Vendor 089 - Professional Services,Professional Services,Jaipur,Rajasthan,India,vendor089@example.com,+91-00000-00089,SYNTH-GST-0089,15,2025-02-22,Active,Medium
+VEN-0090,Fictional Vendor 090 - Facilities Supplier,Facilities Supplier,Bhubaneswar,Odisha,India,vendor090@example.com,+91-00000-00090,SYNTH-GST-0090,30,2025-03-11,Inactive,High
+VEN-0091,Fictional Vendor 091 - Manufacturer,Manufacturer,Lucknow,Uttar Pradesh,India,vendor091@example.com,+91-00000-00091,SYNTH-GST-0091,45,2025-03-28,Active,Low
+VEN-0092,Fictional Vendor 092 - Distributor,Distributor,Guwahati,Assam,India,vendor092@example.com,+91-00000-00092,SYNTH-GST-0092,60,2025-04-14,Active,Medium
+VEN-0093,Fictional Vendor 093 - Technology Service Provider,Technology Service Provider,Indore,Madhya Pradesh,India,vendor093@example.com,+91-00000-00093,SYNTH-GST-0093,15,2025-05-01,Active,High
+VEN-0094,Fictional Vendor 094 - Logistics Provider,Logistics Provider,Kochi,Kerala,India,vendor094@example.com,+91-00000-00094,SYNTH-GST-0094,30,2025-05-18,Active,Low
+VEN-0095,Fictional Vendor 095 - Professional Services,Professional Services,Coimbatore,Tamil Nadu,India,vendor095@example.com,+91-00000-00095,SYNTH-GST-0095,45,2025-06-04,Active,Medium
+VEN-0096,Fictional Vendor 096 - Facilities Supplier,Facilities Supplier,Nagpur,Maharashtra,India,vendor096@example.com,+91-00000-00096,SYNTH-GST-0096,60,2025-06-21,Active,High
+VEN-0097,Fictional Vendor 097 - Manufacturer,Manufacturer,Kolkata,West Bengal,India,vendor097@example.com,+91-00000-00097,SYNTH-GST-0097,15,2025-07-08,Under Review,Low
+VEN-0098,Fictional Vendor 098 - Distributor,Distributor,Mumbai,Maharashtra,India,vendor098@example.com,+91-00000-00098,SYNTH-GST-0098,30,2025-07-25,Active,Medium
+VEN-0099,Fictional Vendor 099 - Technology Service Provider,Technology Service Provider,Bengaluru,Karnataka,India,vendor099@example.com,+91-00000-00099,SYNTH-GST-0099,45,2025-08-11,Active,High
+VEN-0100,Fictional Vendor 100 - Logistics Provider,Logistics Provider,New Delhi,Delhi,India,vendor100@example.com,+91-00000-00100,SYNTH-GST-0100,60,2021-01-01,Inactive,Low
